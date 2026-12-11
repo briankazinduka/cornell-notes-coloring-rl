@@ -270,7 +270,7 @@ def fig_gap_vs_size():
     ax2.set_xlabel("cells needing color")
     ax2.set_ylabel("memory for Double Q's tables (GB)\n"
                    "states x 5 actions x 4 bytes, computed")
-    ax2.set_title("...but the resources do: 4x per 2 cells", loc="left")
+    ax2.set_title("Memory for Double Q's tables: 4x per 2 cells", loc="left")
     # Make the base of the exponent explicit: one extra cell doubles the
     # requirement, so a reader does not have to infer it from the slope.
     for lo in (12, 16):
@@ -335,7 +335,7 @@ def fig_k_sweep():
     axes[0].legend(handles, [LABEL[a] for a in SERIES], frameon=False,
                    fontsize=8, labelcolor=INK, loc="upper center")
     fig.text(0.5, -0.02, "page 0, 3 seeds per point. Double Q's raised gap at "
-             "k=15 and k=30 is its failure mode (see fig3), not a k effect.",
+             "k=15 and k=30 is its failure mode, not a k effect.",
              ha="center", fontsize=7.5, color=INK_2)
     fig.tight_layout()
     out = os.path.join(FIGURES, "fig5_k_sweep.png")
